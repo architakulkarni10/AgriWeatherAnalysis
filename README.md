@@ -16,7 +16,7 @@ The final model acts as a decision-support tool to improve farming efficiency an
 
 - Dataset Source:  
   U.S. National Centers for Environmental Information (NCEI – GSOD)  
-  https://www.ncei.noaa.gov/data/global-summary-of-the-day/
+  [https://www.ncei.noaa.gov/data/global-summary-of-the-day/](https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2022/)
 
 - Station ID: 01001099999 (Jan Mayen, Norway)  
 - Time Period Covered: 1 January 2022 – 31 December 2022  
